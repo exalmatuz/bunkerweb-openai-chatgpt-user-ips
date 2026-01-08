@@ -1,0 +1,4 @@
+SHELL=/bin/bash
+PATH=/sbin:/bin:/usr/sbin:/usr/bin:/usr/local/sbin:/usr/local/bin
+0 * * * * root /usr/local/sbin/update_openai_chatgpt_user_ips.sh
+
